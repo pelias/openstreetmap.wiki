@@ -1,5 +1,3 @@
-## OSM Data Import
-
 ### non-negotiables
 Currently we throw away any item that doesn't have `type`, `id`, `lat`, `lon`, and `name`.
 

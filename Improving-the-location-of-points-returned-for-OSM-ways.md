@@ -14,7 +14,7 @@ The one we currently use is a 'center of gravity' algorithm which uses a spheric
 
 This algorithm is used for all closed ways, regardless of their tags.
 
-Non-closed ways (such as roads) use a basic algorithm which simply returns the midpoint along the line.
+Non-closed ways (such as roads) we use a basic algorithm which simply returns the midpoint along the line.
 
 ### issues
 

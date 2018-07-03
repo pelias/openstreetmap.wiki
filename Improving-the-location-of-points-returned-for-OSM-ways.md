@@ -20,7 +20,7 @@ Non-closed ways (such as roads) we use a basic algorithm which simply returns th
 
 There are three major issues with this approach:
 
-1. The centre of mass for a large feature (such as airports) can be very far from their boundary if it's too far from the road network it becomes unusable by routing/navigation software.
+1. The centre of mass for a large feature (such as airports) can be very far from their boundary. If it's too far from the road network it becomes unusable by routing/navigation software.
 
 2. The centre of mass does not indicate where a pedestrian should enter the building, and could potentially send someone to the wrong side of a building. An equidistant centroid offers no guidance as to which side is preferable to approach.
 

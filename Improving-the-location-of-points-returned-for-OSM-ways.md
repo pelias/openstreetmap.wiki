@@ -54,3 +54,4 @@ The following venues are used as test cases:
 4. https://www.openstreetmap.org/way/57692206 - OSHU Hospital
 5. https://www.openstreetmap.org/way/451267591 - Lloyd Center (mall)
 
+- https://gist.github.com/missinglink/01312677b057dcff13a676f7ebfc1ad3
